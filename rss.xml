@@ -6,7 +6,7 @@
     <description>经济、金融、市场、投资、历史与研究的中文长文。</description>
     <language>zh-CN</language>
     <atom:link href="https://51invest.com/rss.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 03:25:38 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 04:32:40 GMT</lastBuildDate>
 <item>
       <title>产权保护、合同执行与投资激励</title>
       <link>https://51invest.com/economics/learn/property-rights-contract-enforcement-investment-2026/</link>
@@ -149,15 +149,15 @@
     </item>
 <item>
       <title>比较视野下的货币与银行危机史</title>
-      <link>https://51invest.com/history/learn/monetary-banking-crises-comparative-history-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/history/learn/monetary-banking-crises-comparative-history-2026/</guid>
+      <link>https://51invest.com/markets/learn/monetary-banking-crises-comparative-history-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/monetary-banking-crises-comparative-history-2026/</guid>
       <description>不同时代的银行危机共享相似的流动性结构，但制度约束与政策工具改变了危机路径。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
 <item>
       <title>关税史与贸易冲突：制度、财政与政治经济</title>
-      <link>https://51invest.com/history/learn/tariff-history-trade-wars-comparative-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/history/learn/tariff-history-trade-wars-comparative-2026/</guid>
+      <link>https://51invest.com/economics/learn/tariff-history-trade-wars-comparative-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/tariff-history-trade-wars-comparative-2026/</guid>
       <description>关税在历史上同时承担财政收入、产业保护和谈判筹码三种功能。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
@@ -184,8 +184,8 @@
     </item>
 <item>
       <title>全球化与去全球化史：企业、移民与贸易网络</title>
-      <link>https://51invest.com/history/learn/globalization-deglobalization-history-corporations-migration-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/history/learn/globalization-deglobalization-history-corporations-migration-2026/</guid>
+      <link>https://51invest.com/economics/learn/globalization-deglobalization-history-corporations-migration-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/globalization-deglobalization-history-corporations-migration-2026/</guid>
       <description>全球化并非单向推进的直线，十九世纪贸易与移民扩张、战间期收缩、战后复苏和近年供应链重组各有制度基础。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
@@ -268,8 +268,8 @@
     </item>
 <item>
       <title>退休提取与收益顺序风险：从积累到支出的转换</title>
-      <link>https://51invest.com/invest/learn/retirement-decumulation-sequence-returns-risk-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/invest/learn/retirement-decumulation-sequence-returns-risk-2026/</guid>
+      <link>https://51invest.com/markets/learn/retirement-decumulation-sequence-returns-risk-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/retirement-decumulation-sequence-returns-risk-2026/</guid>
       <description>同样平均收益率下，退休初期遭遇下跌对资产寿命的伤害远大于后期下跌，因为提取会锁定损失。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
@@ -394,15 +394,15 @@
     </item>
 <item>
       <title>合成控制法：区域政策评估中的反事实构造</title>
-      <link>https://51invest.com/research/learn/synthetic-control-regional-policy-case-studies-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/research/learn/synthetic-control-regional-policy-case-studies-2026/</guid>
+      <link>https://51invest.com/economics/learn/synthetic-control-regional-policy-case-studies-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/synthetic-control-regional-policy-case-studies-2026/</guid>
       <description>当只有一个地区实施某项政策且找不到理想对照时，合成控制用多个未处理地区的加权组合复制处理前的路径。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
 <item>
       <title>测量误差、衰减偏误与工具变量</title>
-      <link>https://51invest.com/research/learn/measurement-error-attenuation-instrumental-variables-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/research/learn/measurement-error-attenuation-instrumental-variables-2026/</guid>
+      <link>https://51invest.com/economics/learn/measurement-error-attenuation-instrumental-variables-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/measurement-error-attenuation-instrumental-variables-2026/</guid>
       <description>解释变量被测量误差污染时，回归系数通常向零衰减，规模会被低估。</description>
       <pubDate>Invalid Date</pubDate>
     </item>
@@ -618,8 +618,8 @@
     </item>
 <item>
       <title>古典金本位的外围：白银国家、资本流动与调整不对称</title>
-      <link>https://51invest.com/history/learn/classical-gold-standard-periphery-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/history/learn/classical-gold-standard-periphery-2026/</guid>
+      <link>https://51invest.com/markets/learn/classical-gold-standard-periphery-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/classical-gold-standard-periphery-2026/</guid>
       <description>分析 1870—1914 年金本位核心与外围的差异，解释白银贬值、黄金兑换、资本输入与调整负担如何不对称分配。</description>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
     </item>
@@ -688,8 +688,8 @@
     </item>
 <item>
       <title>2008 全球金融危机：影子银行、回购市场与贝尔斯登—雷曼链条</title>
-      <link>https://51invest.com/history/learn/global-financial-crisis-2008-shadow-banking-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/history/learn/global-financial-crisis-2008-shadow-banking-2026/</guid>
+      <link>https://51invest.com/markets/learn/global-financial-crisis-2008-shadow-banking-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/global-financial-crisis-2008-shadow-banking-2026/</guid>
       <description>拆解 2008 年危机中证券化、回购融资、交易商杠杆与流动性挤兑的传导，并比较贝尔斯登、雷曼与 AIG 的不同处置。</description>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
     </item>
@@ -807,8 +807,8 @@
     </item>
 <item>
       <title>动量与崩溃风险：趋势延续、反转与尾部管理</title>
-      <link>https://51invest.com/invest/learn/momentum-crash-risk-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/invest/learn/momentum-crash-risk-2026/</guid>
+      <link>https://51invest.com/markets/learn/momentum-crash-risk-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/momentum-crash-risk-2026/</guid>
       <description>解释动量因子的行为与风险补偿来源、动量崩溃的条件，以及波动缩放与分散化的作用。</description>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
     </item>
@@ -1052,15 +1052,15 @@
     </item>
 <item>
       <title>双重差分（DID）：平行趋势、处理时点与异质性效应</title>
-      <link>https://51invest.com/research/learn/difference-in-differences-parallel-trends-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/research/learn/difference-in-differences-parallel-trends-2026/</guid>
+      <link>https://51invest.com/economics/learn/difference-in-differences-parallel-trends-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/difference-in-differences-parallel-trends-2026/</guid>
       <description>解释双重差分的识别假设、事件研究检验与多时点处理的偏误，比较交错 DID 与合成控制。</description>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
     </item>
 <item>
       <title>季节性与季节调整：同比、环比与移动假日</title>
-      <link>https://51invest.com/research/learn/seasonality-seasonal-adjustment-2026/</link>
-      <guid isPermaLink="true">https://51invest.com/research/learn/seasonality-seasonal-adjustment-2026/</guid>
+      <link>https://51invest.com/economics/learn/seasonality-seasonal-adjustment-2026/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/seasonality-seasonal-adjustment-2026/</guid>
       <description>解释季节性的来源、X-13 等方法与同比/环比的取舍，以及春节等移动假日和疫情对季调的影响。</description>
       <pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
     </item>
@@ -1878,8 +1878,8 @@
     </item>
 <item>
       <title>因子拥挤：当同一套 Alpha 变成集体风险</title>
-      <link>https://51invest.com/invest/learn/factor-crowding-alpha-collective-risk-deleveraging/</link>
-      <guid isPermaLink="true">https://51invest.com/invest/learn/factor-crowding-alpha-collective-risk-deleveraging/</guid>
+      <link>https://51invest.com/markets/learn/factor-crowding-alpha-collective-risk-deleveraging/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/factor-crowding-alpha-collective-risk-deleveraging/</guid>
       <description>因子拥挤不是“很多人用同一个因子”，而是“很多人用同一种交易表达同一个因子”。当杠杆、空头和流动性同向时，一次赎回或去杠杆会让因子收益瞬间反转。</description>
       <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
     </item>
@@ -1962,8 +1962,8 @@
     </item>
 <item>
       <title>ARKK 2020—2022：叙事、集中度与回撤</title>
-      <link>https://51invest.com/invest/learn/arkk-2020-2022-narrative-concentration-drawdown/</link>
-      <guid isPermaLink="true">https://51invest.com/invest/learn/arkk-2020-2022-narrative-concentration-drawdown/</guid>
+      <link>https://51invest.com/markets/learn/arkk-2020-2022-narrative-concentration-drawdown/</link>
+      <guid isPermaLink="true">https://51invest.com/markets/learn/arkk-2020-2022-narrative-concentration-drawdown/</guid>
       <description>ARKK 在 2020 年因集中押注创新主题获得极高回报，随后在利率上行和成长股重估中大幅回撤。把叙事、持仓集中度和资金流放在一起，才能区分“策略失效”与“估值周期”。</description>
       <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
     </item>
@@ -2186,8 +2186,8 @@
     </item>
 <item>
       <title>识别策略比较：DID、IV 与断点</title>
-      <link>https://51invest.com/research/learn/identification-did-iv-rd/</link>
-      <guid isPermaLink="true">https://51invest.com/research/learn/identification-did-iv-rd/</guid>
+      <link>https://51invest.com/economics/learn/identification-did-iv-rd/</link>
+      <guid isPermaLink="true">https://51invest.com/economics/learn/identification-did-iv-rd/</guid>
       <description>本文把“DID”“IV”“断点”放在同一条判断链上，先统一口径，再谈机制和边界。</description>
       <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
     </item>
